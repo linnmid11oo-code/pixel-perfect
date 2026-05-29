@@ -1,0 +1,235 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f2f2;
+}
+
+.page {
+  min-height: 100vh;
+}
+
+.header {
+  height: 74px;
+  background: #173f3f;
+}
+
+.main {
+  width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  padding: 52px 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  padding: 52px 0;
+}
+
+.welcome {
+  width: 1144px;
+  height: 58px;
+  background: white;
+  border: 1px dashed #999;
+}
+
+.top-cards {
+  display: flex;
+  gap: 24px;
+}
+
+.card {
+  height: 312px;
+  border-radius: 16px;
+  background: white;
+  box-sizing: border-box;
+  padding: 24px;
+}
+
+.reading-card {
+  width: 554px;
+}
+
+.telegram-card {
+  width: 566px;
+}
+
+/* Первая карточка */
+
+.reading-card__header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.reading-card__icon {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.reading-card__label {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #123c3c;
+}
+
+.reading-card__content {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.reading-card__image {
+  width: 177px;
+  height: 172px;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+  border-radius: 10px;
+}
+
+.reading-card__text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.reading-card__title {
+  margin: 0;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  color: #123c3c;
+}
+
+.reading-card__author {
+  margin: 16px 0 0;
+  font-size: 16px;
+  line-height: 22px;
+  color: #123c3c;
+}
+
+.reading-card__percent {
+  margin: 24px 0 8px;
+  font-size: 14px;
+  line-height: 18px;
+  color: #123c3c;
+}
+
+.reading-card__progress {
+  width: 100%;
+  height: 4px;
+  background-color: #d9d9d9;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.reading-card__progress-fill {
+  width: 76%;
+  height: 100%;
+  background-color: #123c3c;
+}
+
+.reading-card__link {
+  align-self: flex-end;
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 18px;
+  color: #bd6539;
+  text-decoration: none;
+}
+
+.reading-card__arrow {
+  margin-left: 4px;
+}
+
+/* Вторая карточка */
+
+.telegram-card {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.telegram-card__text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.telegram-card__title {
+  margin: 0;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  color: #123c3c;
+}
+
+.telegram-card__description {
+  margin: 28px 0 0;
+  font-size: 15px;
+  line-height: 20px;
+  color: #123c3c;
+}
+
+.telegram-card__button {
+  width: 220px;
+  height: 44px;
+  margin-top: 32px;
+  border-radius: 24px;
+  background-color: #bd6539;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+}
+
+.telegram-card__image {
+  width: 167.179px;
+  height: 248px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.materials-section {
+  width: 1144px;
+  height: 482px;
+  border-radius: 16px;
+  background: white;
+  padding: 32px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.section-head {
+  width: 1080;
+  height: 76px;
+  background: #eeeeee;
+}
+
+.materials-row {
+  display: flex;
+  gap: 18px;
+}
+
+.material-card {
+  width: 260px;
+  height: 326px;
+  border-radius: 10px;
+  background: #eeeeee;
+}
